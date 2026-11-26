@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "recodeai"
-version = "0.1.0"
-description = "A lightweight coding agent CLI built with smolagents"
+version = "0.2.0.dev0"
+description = "A minimal, hackable coding agent harness"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "smolagents[openai]",
+    "openai>=1.0",
     "python-dotenv",
 ]
 
